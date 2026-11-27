@@ -1,0 +1,25 @@
+<launch>
+  <arg name="rviz" default="true"/>
+  <arg name="max_speed" default="0.25"/>
+  <arg name="max_yaw_rate" default="0.35"/>
+  <arg name="max_turn_yaw_rate" default="0.9"/>
+  <param name="use_sim_time" value="true"/>
+  <node pkg="g1_ego_bringup" type="gazebo_state_adapter" name="g1_ego_state_adapter" output="screen" required="true">
+    <rosparam file="$(find g1_ego_bringup)/config/adapter.yaml"/>
+  </node>
+  <!-- Some original EGO visualization markers use the frame named world. -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="g1_ego_world_frame"
+        args="0 0 0 0 0 0 map world"/>
+  <node pkg="terrain_analysis" type="terrainAnalysis" name="terrainAnalysis" output="screen" required="true">
+    <rosparam file="$(find g1_ego_bringup)/config/terrain.yaml"/>
+  </node>
+  <include file="$(find g1_ego_bringup)/launch/planner.launch">
+    <arg name="max_speed" value="$(arg max_speed)"/>
+    <arg name="max_yaw_rate" value="$(arg max_yaw_rate)"/>
+    <arg name="max_turn_yaw_rate" value="$(arg max_turn_yaw_rate)"/>
+  </include>
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="g1_ego_rviz"
+        args="-d $(find g1_ego_bringup)/rviz/g1_ego.rviz">
+    <env name="DISABLE_ROS1_EOL_WARNINGS" value="1"/>
+  </node>
+</launch>

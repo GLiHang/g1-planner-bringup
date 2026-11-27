@@ -1,0 +1,24 @@
+<launch>
+  <arg name="max_speed" default="0.25"/>
+  <arg name="max_yaw_rate" default="0.35"/>
+  <node pkg="terrain_analysis" type="terrainAnalysis" name="terrainAnalysis" output="screen" required="true">
+    <rosparam file="$(find g1_tare_bringup)/config/terrain.yaml"/>
+  </node>
+  <node pkg="terrain_analysis_ext" type="terrainAnalysisExt" name="terrainAnalysisExt" output="screen" required="true">
+    <rosparam file="$(find g1_tare_bringup)/config/terrain_ext.yaml"/>
+  </node>
+  <node pkg="local_planner" type="localPlanner" name="localPlanner" output="screen" required="true">
+    <rosparam file="$(find g1_tare_bringup)/config/local_planner.yaml"/>
+    <param name="pathFolder" value="$(find local_planner)/paths"/>
+    <param name="maxSpeed" value="$(arg max_speed)"/>
+    <param name="autonomySpeed" value="$(arg max_speed)"/>
+  </node>
+  <node pkg="local_planner" type="pathFollower" name="pathFollower" output="screen" required="true">
+    <rosparam file="$(find g1_tare_bringup)/config/path_follower.yaml"/>
+    <param name="maxSpeed" value="$(arg max_speed)"/>
+    <param name="autonomySpeed" value="$(arg max_speed)"/>
+    <!-- Upstream maxYawRate is degrees/s; the public launch arg is radians/s. -->
+    <param name="maxYawRate" value="$(eval float(arg('max_yaw_rate')) * 180.0 / 3.141592653589793)"/>
+    <remap from="/cmd_vel" to="/g1_tare/cmd_vel_stamped"/>
+  </node>
+</launch>

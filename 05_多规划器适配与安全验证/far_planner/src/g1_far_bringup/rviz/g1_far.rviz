@@ -1,0 +1,139 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+  - Class: rviz/ControlPanel
+    Name: FAR Control
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 0; 0; 0
+    Frame Rate: 20
+  Displays:
+    - Class: rviz/Grid
+      Name: Ground
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 60
+    - Class: rviz/RobotModel
+      Name: G1
+      Enabled: true
+      Robot Description: robot_description
+    - Class: rviz/PointCloud2
+      Name: Registered scan
+      Enabled: true
+      Alpha: 0.35
+      Topic: /registered_scan
+      Color Transformer: AxisColor
+      Axis: Z
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 5
+    - Class: rviz/PointCloud2
+      Name: Terrain
+      Enabled: false
+      Topic: /terrain_map_ext
+      Color Transformer: Intensity
+      Style: Points
+      Size (Pixels): 2
+    - Class: rviz/Path
+      Name: Local path
+      Enabled: true
+      Topic: /path
+      Color: 255; 180; 30
+      Line Style: Billboards
+      Line Width: 0.05
+    - Class: rviz/Group
+      Name: FAR Planning
+      Enabled: true
+      Displays:
+        - Class: rviz/MarkerArray
+          Name: Visibility graph
+          Enabled: true
+          Marker Topic: /viz_graph_topic
+          Namespaces:
+            freespace_vgraph: true
+            polygon_edge: true
+            trajectory_edge: true
+            global_vertex: false
+            global_vgraph: false
+            localrange_vertex: false
+            frontier_vertex: false
+            odom_edge: false
+            visibility_edge: true
+            boundary_vertex: false
+            boundary_edge: false
+            angle_direct: false
+            freespace_vertex: false
+            trajectory_vertex: false
+            updating_vertex: false
+            vertex_angle: false
+            vertices_matches: false
+            to_goal_edge: false
+          Queue Size: 100
+        - Class: rviz/Marker
+          Name: Global path
+          Enabled: true
+          Marker Topic: /viz_path_topic
+          Namespaces:
+            global_path: true
+          Queue Size: 100
+        - Class: rviz/Marker
+          Name: Goal markers
+          Enabled: true
+          Marker Topic: /viz_node_topic
+          Namespaces:
+            original_goal: true
+            free_goal: true
+            waypoint: true
+            clear_nodes: false
+            free_odom_position: false
+            last_nav_node: false
+            out_contour: false
+          Queue Size: 100
+        - Class: rviz/MarkerArray
+          Name: Obstacle polygons
+          Enabled: false
+          Marker Topic: /viz_poly_topic
+          Queue Size: 100
+        - Class: rviz/MarkerArray
+          Name: Local contour graph
+          Enabled: false
+          Marker Topic: /viz_contour_topic
+          Queue Size: 100
+        - Class: rviz/MarkerArray
+          Name: Viewpoint extension
+          Enabled: true
+          Marker Topic: /viz_viewpoint_extend_topic
+          Queue Size: 100
+        - Class: rviz/PointStamped
+          Name: Requested goal
+          Enabled: true
+          Topic: /goal_point
+          Color: 255; 60; 60
+          Radius: 0.2
+        - Class: rviz/PointStamped
+          Name: Waypoint
+          Enabled: true
+          Topic: /way_point
+          Color: 204; 41; 204
+          Radius: 0.2
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/GoalPointTool
+      Topic: goalpoint
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 30
+      Pitch: 0.8
+      Yaw: 0.8
+      Focal Point:
+        X: 2
+        Y: 2
+        Z: 0.5
+Window Geometry:
+  Width: 1300
+  Height: 850

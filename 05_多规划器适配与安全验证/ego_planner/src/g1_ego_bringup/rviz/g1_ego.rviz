@@ -1,0 +1,88 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 0; 0; 0
+    Frame Rate: 20
+  Displays:
+    - Class: rviz/Grid
+      Name: Ground
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 60
+    - Class: rviz/RobotModel
+      Name: G1
+      Enabled: true
+      Robot Description: robot_description
+    - Class: rviz/PointCloud2
+      Name: Registered scan
+      Enabled: true
+      Topic: /registered_scan
+      Color Transformer: AxisColor
+      Axis: Z
+      Alpha: 0.35
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 5
+    - Class: rviz/Path
+      Name: EGO optimized trajectory
+      Enabled: true
+      Topic: /g1_ego/local_path
+      Color: 60; 255; 100
+      Line Style: Billboards
+      Line Width: 0.08
+    - Class: rviz/Group
+      Name: EGO Planning
+      Enabled: true
+      Displays:
+        - Class: rviz/Marker
+          Name: Goal
+          Enabled: true
+          Marker Topic: /ego_ground_planner/goal_point
+          Queue Size: 10
+        - Class: rviz/Marker
+          Name: Optimized control points
+          Enabled: true
+          Marker Topic: /ego_ground_planner/optimal_list
+          Queue Size: 100
+        - Class: rviz/Marker
+          Name: A-star initialization
+          Enabled: false
+          Marker Topic: /ego_ground_planner/a_star_list
+          Queue Size: 100
+        - Class: rviz/Marker
+          Name: Initial trajectory
+          Enabled: false
+          Marker Topic: /ego_ground_planner/init_list
+          Queue Size: 100
+        - Class: rviz/PointCloud2
+          Name: Inflated obstacles
+          Enabled: false
+          Topic: /grid_map/occupancy_inflate
+          Color Transformer: FlatColor
+          Color: 255; 180; 50
+          Alpha: 0.3
+          Style: Flat Squares
+          Size (m): 0.15
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/SetGoal
+      Topic: /move_base_simple/goal
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 25
+      Pitch: 0.9
+      Yaw: 0.8
+      Focal Point:
+        X: 2
+        Y: 2
+        Z: 0.6
+Window Geometry:
+  Width: 1250
+  Height: 850

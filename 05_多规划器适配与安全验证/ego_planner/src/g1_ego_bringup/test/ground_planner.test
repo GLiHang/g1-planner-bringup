@@ -1,0 +1,12 @@
+<launch>
+  <param name="use_sim_time" value="false"/>
+  <node pkg="g1_ego_bringup" type="ego_ground_node" name="ego_ground_planner" output="screen" required="true">
+    <rosparam file="$(find g1_ego_bringup)/config/ego_g1.yaml"/>
+    <param name="grid_map/map_size_x" value="20.0"/>
+    <param name="grid_map/map_size_y" value="20.0"/>
+    <remap from="/grid_map/odom" to="/g1_ego/odometry"/>
+    <remap from="/grid_map/cloud" to="/g1_ego/obstacle_cloud"/>
+  </node>
+  <test test-name="g1_ego_ground_planner" pkg="g1_ego_bringup"
+        type="test_ground_planner.py" time-limit="70"/>
+</launch>

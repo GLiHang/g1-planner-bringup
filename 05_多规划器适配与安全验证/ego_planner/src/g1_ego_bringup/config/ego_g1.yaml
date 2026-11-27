@@ -1,0 +1,75 @@
+# Ground adaptation around the original EGOPlannerManager.
+planning_height: 1.22
+max_speed: 0.25
+max_yaw_rate: 0.35
+# Faster turns before walking; angular acceleration also smooths the handoff.
+max_turn_yaw_rate: 0.9
+max_yaw_accel: 1.5
+turn_yaw_gain: 2.5
+max_accel: 0.3
+replan_period: 0.5
+lookahead: 0.5
+# Full-speed/resume angle; a separate larger angle starts a turn in place.
+heading_threshold: 0.30
+heading_stop_threshold: 0.75
+# Filter the pelvis twist before using it as the EGO initial velocity (seconds).
+velocity_filter_tau: 0.35
+yaw_gain: 2.0
+goal_tolerance: 0.45
+slowdown_distance: 1.2
+sensor_timeout: 0.5
+plan_timeout: 1.5
+obstacle_height: 0.15
+obstacle_top: 1.5
+map_range: 8.0
+map_cloud_resolution: 0.15
+
+grid_map/planar_mode: true
+grid_map/planning_height: 1.22
+grid_map/planar_tolerance: 0.03
+grid_map/resolution: 0.15
+grid_map/map_size_x: 60.0
+grid_map/map_size_y: 60.0
+grid_map/map_size_z: 2.7
+grid_map/ground_height: 0.0
+grid_map/local_update_range_x: 9.0
+grid_map/local_update_range_y: 9.0
+grid_map/local_update_range_z: 3.0
+grid_map/obstacles_inflation: 0.30
+grid_map/local_map_margin: 3
+grid_map/pose_type: 2
+grid_map/frame_id: map
+grid_map/virtual_ceil_height: -1.0
+grid_map/visualization_truncate_height: 1.5
+grid_map/show_occ_time: false
+# Depth input is unused; valid defaults keep upstream image buffers initialized.
+grid_map/cx: 320.0
+grid_map/cy: 240.0
+grid_map/fx: 320.0
+grid_map/fy: 320.0
+grid_map/skip_pixel: 4
+grid_map/k_depth_scaling_factor: 1000.0
+grid_map/depth_filter_tolerance: 0.15
+grid_map/depth_filter_maxdist: 8.0
+grid_map/depth_filter_mindist: 0.2
+grid_map/depth_filter_margin: 1
+grid_map/min_ray_length: 0.1
+grid_map/max_ray_length: 8.0
+
+manager/max_vel: 0.25
+manager/max_acc: 0.3
+manager/max_jerk: 1.0
+manager/control_points_distance: 0.30
+manager/feasibility_tolerance: 0.10
+manager/planning_horizon: 4.0
+optimization/lambda_smooth: 1.0
+optimization/lambda_collision: 2.0
+optimization/lambda_feasibility: 0.1
+optimization/lambda_fitness: 1.0
+optimization/dist0: 0.20
+optimization/max_vel: 0.25
+optimization/max_acc: 0.3
+optimization/order: 3
+bspline/limit_vel: 0.25
+bspline/limit_acc: 0.3
+bspline/limit_ratio: 1.1

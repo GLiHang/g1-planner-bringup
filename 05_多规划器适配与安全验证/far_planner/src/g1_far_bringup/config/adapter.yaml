@@ -1,0 +1,8 @@
+body_link: g1_12dof_gazebo::pelvis
+body_frame: pelvis
+lidar_frame: mid360_link
+min_range: 0.35
+max_range: 25.0
+voxel_size: 0.08
+outlier_mean_k: 12
+outlier_stddev: 1.0

@@ -1,0 +1,16 @@
+[WARN] [1792338252.795185398]: Waiting for a pelvis pose at the lidar timestamp
+... logging to /home/cloud/.ros/log/rostest-cloud-JIAOLONG-Series-50991.log
+[ROSUNIT] Outputting test results to /home/cloud/.ros/test_results/g1_far_bringup/rostest-test_adapters.xml
+[Testcase: testg1_far_adapters] ... ok
+
+[ROSTEST]-----------------------------------------------------------------------
+
+[g1_far_bringup.rosunit-g1_far_adapters/test_transforms_goal_gating_limits_and_timeouts][passed]
+
+SUMMARY
+[32m * RESULT: SUCCESS[0m
+ * TESTS: 1
+ * ERRORS: 0
+ * FAILURES: 0
+
+rostest log file is in /home/cloud/.ros/log/rostest-cloud-JIAOLONG-Series-50991.log

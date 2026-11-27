@@ -1,0 +1,263 @@
+hit: 0.847298
+miss: -0.619039
+min log: -1.99243
+max: 3.4761
+thresh log: 1.38629
+[INFO] [1792374701.372740565]: G1 EGO: DISABLED
+[INFO] [1792374702.233266918]: G1 EGO: WAITING_FOR_GOAL
+[INFO] [1792374702.686621165]: G1 EGO: PLANNING
+
+[rebo replan]: -------------------------------------0
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.020,total_t(ms)=0.020,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000215[0m,optimize:0.000166,refine:4.93e-05
+[INFO] [1792374702.873374695]: G1 EGO: ALIGNING
+
+[rebo replan]: -------------------------------------1
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.023,total_t(ms)=0.023,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000273[0m,optimize:0.000155,refine:0.000118
+[INFO] [1792374703.692809896]: G1 EGO: FOLLOWING
+
+[rebo replan]: -------------------------------------2
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.010,total_t(ms)=0.010,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000111[0m,optimize:6.61e-05,refine:4.47e-05
+[INFO] [1792374703.873284956]: G1 EGO: WAITING_FOR_GOAL
+[INFO] [1792374704.024206452]: G1 EGO: PLANNING
+
+[rebo replan]: -------------------------------------3
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.016,total_t(ms)=0.017,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000191[0m,optimize:0.000106,refine:8.53e-05
+[INFO] [1792374704.373896758]: G1 EGO: ALIGNING
+
+[rebo replan]: -------------------------------------4
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.009,total_t(ms)=0.009,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000108[0m,optimize:5.92e-05,refine:4.92e-05
+[INFO] [1792374705.132960454]: G1 EGO: FOLLOWING
+
+[rebo replan]: -------------------------------------5
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.010,total_t(ms)=0.010,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m9.69e-05[0m,optimize:5.89e-05,refine:3.79e-05
+
+[rebo replan]: -------------------------------------6
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.012,total_t(ms)=0.012,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000127[0m,optimize:7.29e-05,refine:5.45e-05
+
+[rebo replan]: -------------------------------------7
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.019,total_t(ms)=0.020,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000217[0m,optimize:0.000114,refine:0.000103
+
+[rebo replan]: -------------------------------------8
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.019,total_t(ms)=0.020,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000191[0m,optimize:0.000104,refine:8.63e-05
+
+[rebo replan]: -------------------------------------9
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.011,total_t(ms)=0.011,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000102[0m,optimize:6.15e-05,refine:4.08e-05
+
+[rebo replan]: -------------------------------------10
+start:    0    0 1.22,  0.0435 -0.0661       0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.010,total_t(ms)=0.010,cost=0.042
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m9.27e-05[0m,optimize:5.59e-05,refine:3.68e-05
+
+[rebo replan]: -------------------------------------11
+start:    0    0 1.22,  0.0805 -0.0731       0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.010,total_t(ms)=0.010,cost=0.035
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m9.75e-05[0m,optimize:5.5e-05,refine:4.25e-05
+
+[rebo replan]: -------------------------------------12
+start:    0    0 1.22,    0.09 -0.0754       0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.031,total_t(ms)=0.032,cost=0.034
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.00031[0m,optimize:0.00017,refine:0.00014
+
+[rebo replan]: -------------------------------------13
+start:    0    0 1.22, 0.0989 -0.057      0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.020,total_t(ms)=0.020,cost=0.031
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000216[0m,optimize:0.000108,refine:0.000109
+
+[rebo replan]: -------------------------------------14
+start:    0    0 1.22,  0.0991 -0.0587       0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.010,total_t(ms)=0.010,cost=0.031
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000106[0m,optimize:5.93e-05,refine:4.65e-05
+
+[rebo replan]: -------------------------------------15
+start:    0    0 1.22,  0.0988 -0.0601       0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.009,total_t(ms)=0.010,cost=0.032
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000105[0m,optimize:6.09e-05,refine:4.4e-05
+
+[rebo replan]: -------------------------------------16
+start:    0    0 1.22,  0.0984 -0.0613       0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.020,total_t(ms)=0.020,cost=0.032
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000211[0m,optimize:0.000104,refine:0.000107
+
+[rebo replan]: -------------------------------------17
+start:    0    0 1.22,   0.098 -0.0624       0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.018,total_t(ms)=0.019,cost=0.032
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000207[0m,optimize:0.000104,refine:0.000102
+[INFO] [1792374711.653142437]: G1 EGO: ROTATING
+
+[rebo replan]: -------------------------------------18
+start:    0    0 1.22,   0.0594 -0.00398        0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.010,total_t(ms)=0.011,cost=0.038
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m8.63e-05[0m,optimize:5.66e-05,refine:2.97e-05
+
+[rebo replan]: -------------------------------------19
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.018,total_t(ms)=0.018,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000191[0m,optimize:0.000104,refine:8.64e-05
+
+[rebo replan]: -------------------------------------20
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.011,total_t(ms)=0.011,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m9.66e-05[0m,optimize:5.98e-05,refine:3.67e-05
+
+[rebo replan]: -------------------------------------21
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.010,total_t(ms)=0.010,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m9.67e-05[0m,optimize:5.95e-05,refine:3.72e-05
+[INFO] [1792374713.592964655]: G1 EGO: FOLLOWING
+[INFO] [1792374713.812774190]: G1 EGO: BLOCKED_OR_NO_PATH
+[INFO] [1792374713.872704915]: G1 EGO: BLOCKED_AT_ROBOT
+
+[rebo replan]: -------------------------------------22
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.026,total_t(ms)=0.027,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000218[0m,optimize:0.000125,refine:9.32e-05
+[INFO] [1792374714.373879170]: G1 EGO: FOLLOWING
+[INFO] [1792374714.504883743]: G1 EGO: DISABLED
+[INFO] [1792374714.507601990]: G1 EGO: PLANNING
+
+[rebo replan]: -------------------------------------23
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.018,total_t(ms)=0.019,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000197[0m,optimize:0.000108,refine:8.86e-05
+[INFO] [1792374714.873844122]: G1 EGO: FOLLOWING
+
+[rebo replan]: -------------------------------------24
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.009,total_t(ms)=0.010,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m9.49e-05[0m,optimize:5.87e-05,refine:3.62e-05
+[INFO] [1792374715.512763443]: G1 EGO: WAITING_FOR_DATA
+[INFO] [1792374715.572951519]: G1 EGO: FOLLOWING
+[INFO] [1792374715.772742728]: G1 EGO: GOAL_REACHED
+[INFO] [1792374715.794096417]: G1 EGO: WAITING_FOR_GOAL
+[INFO] [1792374716.395066019]: G1 EGO: PLANNING
+
+[rebo replan]: -------------------------------------25
+start:    0    0 1.22, 0 0 0
+goal:   3    0 1.22, 0 0 0
+[32miter(+1)=4,time(ms)=0.026,keep optimizing
+[0m[32miter(+1)=1,time(ms)=0.008,keep optimizing
+[0m[32miter(+1)=1,time(ms)=0.007,keep optimizing
+[0mfirst_optimize_step_success=0
+
+[rebo replan]: -------------------------------------26
+start:    0    0 1.22, 0 0 0
+goal:   3    0 1.22, 0 0 0
+iter=5,time(ms)=0.29,rebound.
+[32miter(+1)=28,time(ms)=0.135,total_t(ms)=0.459,cost=0.164
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.001[0m,optimize:0.00076,refine:0.00028
+[INFO] [1792374716.875943589]: G1 EGO: ALIGNING
+[INFO] [1792374716.879776325]: G1 EGO: WAITING_FOR_GOAL
+[INFO] [1792374716.882478012]: G1 EGO: DISABLED
+des manager
+... logging to /home/cloud/.ros/log/rostest-cloud-JIAOLONG-Series-53127.log
+[ROSUNIT] Outputting test results to /home/cloud/.ros/test_results/g1_ego_bringup/rostest-test_ground_planner.xml
+[Testcase: testg1_ego_ground_planner] ... ok
+
+[ROSTEST]-----------------------------------------------------------------------
+
+[g1_ego_bringup.rosunit-g1_ego_ground_planner/test_ego_planar_avoidance_enable_and_stopping][passed]
+
+SUMMARY
+[32m * RESULT: SUCCESS[0m
+ * TESTS: 1
+ * ERRORS: 0
+ * FAILURES: 0
+
+rostest log file is in /home/cloud/.ros/log/rostest-cloud-JIAOLONG-Series-53127.log

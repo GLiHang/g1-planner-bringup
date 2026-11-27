@@ -1,0 +1,109 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 0; 0; 0
+    Frame Rate: 20
+  Displays:
+    - Class: rviz/Grid
+      Name: Ground
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 60
+    - Class: rviz/RobotModel
+      Name: G1
+      Enabled: true
+      Robot Description: robot_description
+    - Class: rviz/PointCloud2
+      Name: Registered scan
+      Enabled: true
+      Topic: /registered_scan
+      Color Transformer: AxisColor
+      Axis: Z
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 5
+    - Class: rviz/PointCloud2
+      Name: Terrain
+      Enabled: false
+      Topic: /terrain_map
+      Color Transformer: Intensity
+      Style: Points
+      Size (Pixels): 2
+    - Class: rviz/Path
+      Name: Local path
+      Enabled: true
+      Topic: /path
+      Color: 255; 180; 30
+      Line Style: Lines
+      Line Width: 0.04
+    - Class: rviz/Path
+      Name: TARE global path
+      Enabled: true
+      Topic: /sensor_coverage_planner/global_path
+      Color: 98; 240; 231
+      Line Style: Billboards
+      Line Width: 0.10
+    - Class: rviz/Group
+      Name: TARE Exploration
+      Enabled: true
+      Displays:
+        - Class: rviz/Marker
+          Name: LocalPlanningHorizon
+          Enabled: true
+          Marker Topic: /sensor_coverage_planner/tare_visualizer/local_planning_horizon
+          Namespaces:
+            "": true
+          Queue Size: 100
+        - Class: rviz/Marker
+          Name: ExploringSubspaces
+          Enabled: true
+          Marker Topic: /sensor_coverage_planner/tare_visualizer/exploring_subspaces
+          Namespaces:
+            "": true
+          Queue Size: 100
+        - Class: rviz/PointCloud2
+          Name: SelectedViewPoints
+          Enabled: true
+          Topic: /sensor_coverage_planner/selected_viewpoint_vis_cloud
+          Position Transformer: XYZ
+          Color Transformer: FlatColor
+          Color: 245; 121; 0
+          Alpha: 1
+          Style: Spheres
+          Size (m): 0.25
+          Decay Time: 0
+          Queue Size: 10
+        - Class: rviz/Path
+          Name: TARE LocalPath
+          Enabled: true
+          Topic: /sensor_coverage_planner/local_path
+          Color: 45; 66; 253
+          Line Style: Billboards
+          Line Width: 0.10
+        - Class: rviz/PointStamped
+          Name: Waypoint
+          Enabled: true
+          Topic: /way_point
+          Color: 204; 41; 204
+          Radius: 0.25
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 30
+      Pitch: 0.8
+      Yaw: 0.8
+      Focal Point:
+        X: 2
+        Y: 2
+        Z: 0.5
+Window Geometry:
+  Width: 1200
+  Height: 800

@@ -1,0 +1,15 @@
+kAutoStart: false
+kRushHome: true
+kRushHomeDist: 2.0
+kTerrainCollisionThreshold: 0.18
+kLookAheadDistance: 2.0
+kExtendWayPointDistanceBig: 3.0
+kExtendWayPointDistanceSmall: 1.2
+kViewPointCollisionMargin: 0.35
+kViewPointCollisionMarginZPlus: 0.35
+kViewPointCollisionMarginZMinus: 0.35
+kViewPointHeightFromTerrain: 1.15
+viewpoint_manager/number_x: 40
+viewpoint_manager/number_y: 40
+viewpoint_manager/resolution_x: 0.5
+viewpoint_manager/resolution_y: 0.5

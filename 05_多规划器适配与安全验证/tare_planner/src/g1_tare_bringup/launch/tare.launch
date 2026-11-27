@@ -1,0 +1,27 @@
+<launch>
+  <arg name="rviz" default="true"/>
+  <arg name="max_speed" default="0.25"/>
+  <arg name="max_yaw_rate" default="0.35"/>
+  <param name="use_sim_time" value="true"/>
+  <node pkg="g1_tare_bringup" type="gazebo_state_adapter" name="g1_tare_state_adapter" output="screen" required="true">
+    <rosparam file="$(find g1_tare_bringup)/config/adapter.yaml"/>
+  </node>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="g1_tare_sensor_to_vehicle"
+        args="0 0 0 0 0 0 sensor vehicle"/>
+  <include file="$(find g1_tare_bringup)/launch/middleware.launch">
+    <arg name="max_speed" value="$(arg max_speed)"/>
+    <arg name="max_yaw_rate" value="$(arg max_yaw_rate)"/>
+  </include>
+  <node pkg="tare_planner" type="tare_planner_node" name="tare_planner_node" ns="sensor_coverage_planner" output="screen" required="true">
+    <rosparam file="$(find tare_planner)/config/indoor.yaml"/>
+    <rosparam file="$(find g1_tare_bringup)/config/tare_g1.yaml"/>
+  </node>
+  <node pkg="g1_tare_bringup" type="command_adapter.py" name="g1_tare_command_adapter" output="screen" required="true">
+    <param name="max_speed" value="$(arg max_speed)"/>
+    <param name="max_yaw_rate" value="$(arg max_yaw_rate)"/>
+  </node>
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="g1_tare_rviz"
+        args="-d $(find g1_tare_bringup)/rviz/g1_tare.rviz">
+    <env name="DISABLE_ROS1_EOL_WARNINGS" value="1"/>
+  </node>
+</launch>

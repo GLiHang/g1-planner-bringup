@@ -1,0 +1,28 @@
+# ROS build products
+**/build/
+**/devel/
+**/install/
+**/log/
+
+# Large archives and binary packages
+*.zip
+*.tar
+*.tar.gz
+*.bag
+*.db3
+
+# Training runs, datasets and local environments
+**/.venv/
+**/__pycache__/
+*.py[cod]
+**/logs/*/
+!**/logs/g1/exported/policies/policy_lstm_1.pt
+
+# IDE and local settings
+**/.vscode/
+**/.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db

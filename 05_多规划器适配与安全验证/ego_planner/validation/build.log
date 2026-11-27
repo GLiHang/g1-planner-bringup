@@ -1,0 +1,259 @@
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_AuxCommand
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_LQRTrajectory
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Odometry
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_StatusData
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Corrections
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Gains
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Serial
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_PositionCommand
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_PPROutputData
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_OutputData
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_SO3Command
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_TRPYCommand
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_py
+Scanning dependencies of target plan_env
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomPoint
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Building CXX object plan_env/CMakeFiles/plan_env.dir/src/grid_map.cpp.o
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomMsg
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_py
+[  1%] Built target livox_laser_simulation_generate_messages_nodejs
+[  1%] Built target tf_generate_messages_py
+[  1%] Built target tf2_msgs_generate_messages_cpp
+[  1%] Built target actionlib_generate_messages_nodejs
+[  1%] Built target tf_generate_messages_eus
+[  1%] Built target tf2_msgs_generate_messages_lisp
+[  1%] Built target actionlib_generate_messages_eus
+[  1%] Built target actionlib_generate_messages_lisp
+[  1%] Built target tf_generate_messages_nodejs
+[  1%] Built target pcl_msgs_generate_messages_nodejs
+[  1%] Built target pcl_msgs_generate_messages_lisp
+[  1%] Built target tf_generate_messages_cpp
+[  2%] Built target livox_laser_simulation_generate_messages_py
+[  2%] Built target tf2_msgs_generate_messages_nodejs
+[  2%] Built target livox_laser_simulation_generate_messages_lisp
+[  2%] Built target tf2_msgs_generate_messages_py
+[  2%] Built target pcl_msgs_generate_messages_py
+[  2%] Built target pcl_msgs_generate_messages_cpp
+[  2%] Built target tf_generate_messages_lisp
+[  2%] Built target pcl_msgs_generate_messages_eus
+[  2%] Built target actionlib_generate_messages_cpp
+[  2%] Built target gazebo_msgs_generate_messages_lisp
+[  2%] Built target livox_laser_simulation_generate_messages_cpp
+[  2%] Built target gazebo_msgs_generate_messages_cpp
+[  2%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  2%] Built target dynamic_reconfigure_generate_messages_lisp
+[  2%] Built target std_srvs_generate_messages_py
+[  2%] Built target std_srvs_generate_messages_lisp
+[  2%] Built target dynamic_reconfigure_generate_messages_py
+[  2%] Built target dynamic_reconfigure_gencfg
+[  2%] Built target std_srvs_generate_messages_nodejs
+[  2%] Built target gazebo_ros_gencfg
+[  2%] Built target dynamic_reconfigure_generate_messages_eus
+[  2%] Built target std_srvs_generate_messages_eus
+[  2%] Built target gazebo_msgs_generate_messages_eus
+[  2%] Built target trajectory_msgs_generate_messages_eus
+[  2%] Built target gazebo_msgs_generate_messages_nodejs
+[  2%] Built target trajectory_msgs_generate_messages_cpp
+[  2%] Built target trajectory_msgs_generate_messages_nodejs
+[  2%] Built target gazebo_msgs_generate_messages_py
+[  2%] Built target dynamic_reconfigure_generate_messages_cpp
+[  2%] Built target std_srvs_generate_messages_cpp
+[  2%] Built target trajectory_msgs_generate_messages_py
+[  2%] Built target trajectory_msgs_generate_messages_lisp
+[  2%] Built target pcl_ros_gencfg
+[  2%] Built target topic_tools_generate_messages_nodejs
+[  3%] Built target terrainAnalysis
+[  3%] Built target _ego_planner_generate_messages_check_deps_Bspline
+[  3%] Built target _ego_planner_generate_messages_check_deps_DataDisp
+[  3%] Built target bond_generate_messages_eus
+[  3%] Built target nodelet_generate_messages_cpp
+[  3%] Built target topic_tools_generate_messages_py
+[  3%] Built target topic_tools_generate_messages_lisp
+[  3%] Built target nodelet_generate_messages_nodejs
+[  3%] Built target bond_generate_messages_py
+[  3%] Built target bond_generate_messages_nodejs
+[  3%] Built target nodelet_generate_messages_lisp
+[  3%] Built target bond_generate_messages_cpp
+[  3%] Built target nodelet_generate_messages_py
+[  3%] Built target topic_tools_generate_messages_eus
+[  3%] Built target bond_generate_messages_lisp
+[  3%] Built target nodelet_topic_tools_gencfg
+[  3%] Built target nodelet_generate_messages_eus
+[  3%] Built target topic_tools_generate_messages_cpp
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_MotorCmd
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_HighState
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_MoveCmd
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_IMU
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_LowState
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_Cartesian
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_HighCmd
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_BmsCmd
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_BmsState
+[  3%] Built target _unitree_legged_msgs_generate_messages_check_deps_MotorState
+[  3%] Built target controller_manager_msgs_generate_messages_cpp
+[  4%] Built target unitree_move_kinetic
+[  5%] Built target unitree_external_force
+[  5%] Built target _unitree_legged_msgs_generate_messages_check_deps_LED
+[  5%] Built target controller_manager_msgs_generate_messages_lisp
+[  5%] Built target _unitree_legged_msgs_generate_messages_check_deps_LowCmd
+[  5%] Built target controller_manager_msgs_generate_messages_eus
+[  5%] Built target controller_manager_msgs_generate_messages_nodejs
+[  5%] Built target controller_manager_msgs_generate_messages_py
+[ 10%] Built target quadrotor_msgs_generate_messages_nodejs
+[ 23%] Built target yaml-cpp
+[ 28%] Built target quadrotor_msgs_generate_messages_py
+[ 34%] Built target quadrotor_msgs_generate_messages_cpp
+[ 39%] Built target quadrotor_msgs_generate_messages_eus
+[ 45%] Built target quadrotor_msgs_generate_messages_lisp
+[ 47%] Built target livox_laser_simulation_generate_messages_eus
+[ 48%] Built target ego_planner_generate_messages_lisp
+[ 49%] Built target ego_planner_generate_messages_nodejs
+[ 50%] Built target ego_planner_generate_messages_cpp
+[ 51%] Built target ego_planner_generate_messages_py
+[ 52%] Built target realsense_gazebo_plugin
+[ 53%] Built target ego_planner_generate_messages_eus
+[ 58%] Built target unitree_legged_msgs_generate_messages_py
+[ 63%] Built target unitree_legged_msgs_generate_messages_eus
+[ 69%] Built target unitree_legged_msgs_generate_messages_cpp
+[ 73%] Built target unitree_legged_msgs_generate_messages_lisp
+[ 78%] Built target unitree_legged_msgs_generate_messages_nodejs
+[ 78%] Built target quadrotor_msgs_generate_messages
+[ 78%] Built target encode_msgs
+[ 79%] Built target decode_msgs
+[ 79%] Built target livox_laser_simulation_generate_messages
+[ 79%] Built target unitree_legged_msgs_generate_messages
+[ 79%] Built target ego_planner_generate_messages
+[ 81%] Built target livox_laser_simulation
+[ 81%] Built target unitree_legged_msgs_gencpp
+[ 82%] Built target unitreeDrawForcePlugin
+[ 86%] Built target junior_ctrl
+[ 86%] Built target unitreeFootContactPlugin
+[ 87%] Built target unitree_controller
+[ 88%] Built target unitree_legged_control
+[ 89%] Built target unitree_servo
+[ 90%] Built target pose_publisher
+[ 90%] Linking CXX shared library /home/cloud/robot/5/ego_planner/devel/lib/libplan_env.so
+[ 91%] Built target plan_env
+Scanning dependencies of target path_searching
+[ 92%] Building CXX object path_searching/CMakeFiles/path_searching.dir/src/dyn_a_star.cpp.o
+[ 92%] Linking CXX shared library /home/cloud/robot/5/ego_planner/devel/lib/libpath_searching.so
+[ 92%] Built target path_searching
+Scanning dependencies of target bspline_opt
+[ 92%] Building CXX object bspline_opt/CMakeFiles/bspline_opt.dir/src/bspline_optimizer.cpp.o
+/home/cloud/robot/5/ego_planner/src/bspline_opt/src/bspline_optimizer.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)’:
+/home/cloud/robot/5/ego_planner/src/bspline_opt/src/bspline_optimizer.cpp:50:16: warning: ‘out_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   50 |     int in_id, out_id;
+      |                ^~~~~~
+/home/cloud/robot/5/ego_planner/src/bspline_opt/src/bspline_optimizer.cpp:50:9: warning: ‘in_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   50 |     int in_id, out_id;
+      |         ^~~~~
+[ 92%] Linking CXX shared library /home/cloud/robot/5/ego_planner/devel/lib/libbspline_opt.so
+[ 93%] Built target bspline_opt
+[ 94%] Linking CXX shared library /home/cloud/robot/5/ego_planner/devel/lib/libtraj_utils.so
+[ 94%] Built target traj_utils
+[ 95%] Linking CXX executable /home/cloud/robot/5/ego_planner/devel/lib/ego_planner/traj_server
+Scanning dependencies of target ego_planner
+Scanning dependencies of target ego_planner_node
+[ 95%] Building CXX object plan_manage/CMakeFiles/ego_planner.dir/src/planner_manager.cpp.o
+[ 96%] Building CXX object plan_manage/CMakeFiles/ego_planner_node.dir/src/ego_planner_node.cpp.o
+[ 96%] Building CXX object plan_manage/CMakeFiles/ego_planner_node.dir/src/ego_replan_fsm.cpp.o
+[ 96%] Building CXX object plan_manage/CMakeFiles/ego_planner_node.dir/src/planner_manager.cpp.o
+[ 96%] Built target traj_server
+[ 96%] Linking CXX shared library /home/cloud/robot/5/ego_planner/devel/lib/libego_planner.so
+[ 97%] Linking CXX executable /home/cloud/robot/5/ego_planner/devel/lib/ego_planner/ego_planner_node
+[ 97%] Built target ego_planner
+[ 97%] Linking CXX executable /home/cloud/robot/5/ego_planner/devel/lib/g1_ego_bringup/gazebo_state_adapter
+Scanning dependencies of target ego_ground_node
+[ 97%] Building CXX object g1_ego_bringup/CMakeFiles/ego_ground_node.dir/src/ego_ground_node.cpp.o
+[ 97%] Built target ego_planner_node
+[ 98%] Built target gazebo_state_adapter
+In file included from /home/cloud/robot/5/ego_planner/src/bspline_opt/include/bspline_opt/bspline_optimizer.h:9,
+                 from /home/cloud/robot/5/ego_planner/src/plan_manage/include/plan_manage/planner_manager.h:6,
+                 from /home/cloud/robot/5/ego_planner/src/g1_ego_bringup/src/ego_ground_node.cpp:17:
+/home/cloud/robot/5/ego_planner/src/bspline_opt/include/bspline_opt/lbfgs.hpp: In function ‘int lbfgs::line_search_morethuente(int, double*, double*, double*, double*, double*, const double*, const double*, const double*, const double*, lbfgs::callback_data_t*, const lbfgs::lbfgs_parameter_t*)’:
+/home/cloud/robot/5/ego_planner/src/bspline_opt/include/bspline_opt/lbfgs.hpp:723:54: warning: unused parameter ‘gp’ [-Wunused-parameter]
+  723 |                                        const double *gp,
+      |                                        ~~~~~~~~~~~~~~^~
+In file included from /home/cloud/robot/5/ego_planner/src/plan_manage/include/plan_manage/plan_container.hpp:9,
+                 from /home/cloud/robot/5/ego_planner/src/plan_manage/include/plan_manage/planner_manager.h:10,
+                 from /home/cloud/robot/5/ego_planner/src/g1_ego_bringup/src/ego_ground_node.cpp:17:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h: In member function ‘void PolynomialTraj::init()’:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:47:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   47 |     for (int i = 0; i < times.size(); ++i)
+      |                     ~~^~~~~~~~~~~~~~
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h: In member function ‘double PolynomialTraj::getLength()’:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:186:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  186 |     for (int i = 1; i < traj_vec3d.size(); ++i)
+      |                     ~~^~~~~~~~~~~~~~~~~~~
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h: In member function ‘double PolynomialTraj::getMeanVel()’:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:197:12: warning: unused variable ‘mean_vel’ [-Wunused-variable]
+  197 |     double mean_vel = length / time_sum;
+      |            ^~~~~~~~
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:198:3: warning: no return statement in function returning non-void [-Wreturn-type]
+  198 |   }
+      |   ^
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h: In member function ‘double PolynomialTraj::getAccCost()’:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:205:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  205 |     for (int s = 0; s < times.size(); ++s)
+      |                     ~~^~~~~~~~~~~~~~
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h: In member function ‘double PolynomialTraj::getJerk()’:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:220:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  220 |     for (int s = 0; s < times.size(); ++s)
+      |                     ~~^~~~~~~~~~~~~~
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h: In member function ‘void PolynomialTraj::getMeanAndMaxVel(double&, double&)’:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:253:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  253 |     for (int s = 0; s < times.size(); ++s)
+      |                     ~~^~~~~~~~~~~~~~
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h: In member function ‘void PolynomialTraj::getMeanAndMaxAcc(double&, double&)’:
+/home/cloud/robot/5/ego_planner/src/traj_utils/include/traj_utils/polynomial_traj.h:292:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  292 |     for (int s = 0; s < times.size(); ++s)
+      |                     ~~^~~~~~~~~~~~~~
+[100%] Linking CXX executable /home/cloud/robot/5/ego_planner/devel/lib/g1_ego_bringup/ego_ground_node
+[100%] Built target ego_ground_node
+Base path: /home/cloud/robot/5/ego_planner
+Source space: /home/cloud/robot/5/ego_planner/src
+Build space: /home/cloud/robot/5/ego_planner/build
+Devel space: /home/cloud/robot/5/ego_planner/devel
+Install space: /home/cloud/robot/5/ego_planner/install
+####
+#### Running command: "make cmake_check_build_system" in "/home/cloud/robot/5/ego_planner/build"
+####
+####
+#### Running command: "make -j6 -l6" in "/home/cloud/robot/5/ego_planner/build"
+####

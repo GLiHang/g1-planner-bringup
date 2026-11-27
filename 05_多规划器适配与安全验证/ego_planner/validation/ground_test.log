@@ -1,0 +1,77 @@
+hit: 0.847298
+miss: -0.619039
+min log: -1.99243
+max: 3.4761
+thresh log: 1.38629
+[INFO] [1792372246.766863067]: G1 EGO: DISABLED
+[INFO] [1792372247.647399277]: G1 EGO: WAITING_FOR_GOAL
+[INFO] [1792372247.948483024]: G1 EGO: PLANNING
+
+[rebo replan]: -------------------------------------0
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.038,total_t(ms)=0.039,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000353[0m,optimize:0.000246,refine:0.000106
+[INFO] [1792372248.267425496]: G1 EGO: FOLLOWING
+[INFO] [1792372248.433631497]: G1 EGO: DISABLED
+[INFO] [1792372248.436081140]: G1 EGO: PLANNING
+
+[rebo replan]: -------------------------------------1
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.016,total_t(ms)=0.016,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000186[0m,optimize:9.69e-05,refine:8.96e-05
+[INFO] [1792372248.767211625]: G1 EGO: FOLLOWING
+
+[rebo replan]: -------------------------------------2
+start:    0    0 1.22, 0 0 0
+goal:   2    0 1.22, 0 0 0
+[32miter(+1)=5,time(ms)=0.023,total_t(ms)=0.024,cost=0.051
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.000252[0m,optimize:0.000136,refine:0.000116
+[INFO] [1792372249.386958023]: G1 EGO: WAITING_FOR_DATA
+[INFO] [1792372249.446897643]: G1 EGO: FOLLOWING
+[INFO] [1792372249.606952709]: G1 EGO: GOAL_REACHED
+[INFO] [1792372249.623739736]: G1 EGO: WAITING_FOR_GOAL
+[INFO] [1792372250.225217639]: G1 EGO: PLANNING
+
+[rebo replan]: -------------------------------------3
+start:    0    0 1.22, 0 0 0
+goal:   3    0 1.22, 0 0 0
+[32miter(+1)=4,time(ms)=0.016,keep optimizing
+[0m[32miter(+1)=1,time(ms)=0.005,keep optimizing
+[0m[32miter(+1)=1,time(ms)=0.004,keep optimizing
+[0mfirst_optimize_step_success=0
+
+[rebo replan]: -------------------------------------4
+start:    0    0 1.22, 0 0 0
+goal:   3    0 1.22, 0 0 0
+iter=5,time(ms)=0.19,rebound.
+[32miter(+1)=28,time(ms)=0.081,total_t(ms)=0.286,cost=0.164
+[0mfirst_optimize_step_success=1
+Need to reallocate time.
+total time:[42m0.00064[0m,optimize:0.00048,refine:0.00017
+[INFO] [1792372250.267886128]: G1 EGO: ROTATING
+[INFO] [1792372250.288855750]: G1 EGO: WAITING_FOR_GOAL
+[INFO] [1792372250.291774351]: G1 EGO: DISABLED
+des manager
+... logging to /home/cloud/.ros/log/rostest-cloud-JIAOLONG-Series-24200.log
+[ROSUNIT] Outputting test results to /home/cloud/.ros/test_results/g1_ego_bringup/rostest-test_ground_planner.xml
+[Testcase: testg1_ego_ground_planner] ... ok
+
+[ROSTEST]-----------------------------------------------------------------------
+
+[g1_ego_bringup.rosunit-g1_ego_ground_planner/test_ego_planar_avoidance_enable_and_stopping][passed]
+
+SUMMARY
+[32m * RESULT: SUCCESS[0m
+ * TESTS: 1
+ * ERRORS: 0
+ * FAILURES: 0
+
+rostest log file is in /home/cloud/.ros/log/rostest-cloud-JIAOLONG-Series-24200.log

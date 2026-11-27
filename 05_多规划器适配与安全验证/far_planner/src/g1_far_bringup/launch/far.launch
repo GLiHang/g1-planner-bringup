@@ -1,0 +1,32 @@
+<launch>
+  <arg name="rviz" default="true"/>
+  <arg name="max_speed" default="0.25"/>
+  <arg name="max_yaw_rate" default="0.35"/>
+  <param name="use_sim_time" value="true"/>
+  <node pkg="g1_far_bringup" type="gazebo_state_adapter" name="g1_far_state_adapter" output="screen" required="true">
+    <rosparam file="$(find g1_far_bringup)/config/adapter.yaml"/>
+  </node>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="g1_far_sensor_to_vehicle"
+        args="0 0 0 0 0 0 sensor vehicle"/>
+  <include file="$(find g1_far_bringup)/launch/middleware.launch">
+    <arg name="max_speed" value="$(arg max_speed)"/>
+    <arg name="max_yaw_rate" value="$(arg max_yaw_rate)"/>
+  </include>
+  <node pkg="far_planner" type="far_planner" name="far_planner" output="screen" required="true">
+    <rosparam file="$(find far_planner)/config/default.yaml"/>
+    <rosparam file="$(find g1_far_bringup)/config/far_g1.yaml"/>
+    <remap from="/odom_world" to="/state_estimation"/>
+    <remap from="/terrain_cloud" to="/terrain_map_ext"/>
+    <remap from="/terrain_local_cloud" to="/terrain_map"/>
+    <remap from="/scan_cloud" to="/registered_scan"/>
+  </node>
+  <include file="$(find graph_decoder)/launch/decoder.launch"/>
+  <node pkg="g1_far_bringup" type="command_adapter.py" name="g1_far_command_adapter" output="screen" required="true">
+    <param name="max_speed" value="$(arg max_speed)"/>
+    <param name="max_yaw_rate" value="$(arg max_yaw_rate)"/>
+  </node>
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="g1_far_rviz"
+        args="-d $(find g1_far_bringup)/rviz/g1_far.rviz">
+    <env name="DISABLE_ROS1_EOL_WARNINGS" value="1"/>
+  </node>
+</launch>

@@ -1,0 +1,30 @@
+pubSkipNum: 1
+lookAheadDis: 0.5
+# Align before advancing on tight curves; the G1 yaw rate remains capped by launch.
+yawRateGain: 2.0
+stopYawRateGain: 2.0
+maxYawRate: 20.0
+maxAccel: 0.3
+switchTimeThre: 1.0
+dirDiffThre: 0.15
+stopDisThre: 0.2
+# Slow earlier near the endpoint to avoid circling a close FAR goal.
+slowDwnDisThre: 1.5
+useInclRateToSlow: false
+inclRateThre: 120.0
+slowRate1: 0.25
+slowRate2: 0.5
+slowTime1: 2.0
+slowTime2: 2.0
+useInclToStop: false
+inclThre: 45.0
+stopTime: 5.0
+noRotAtStop: true
+noRotAtGoal: true
+sensorOffsetX: 0.0
+sensorOffsetY: 0.0
+twoWayDrive: false
+maxSpeed: 0.25
+autonomySpeed: 0.25
+autonomyMode: true
+joyToSpeedDelay: 2.0

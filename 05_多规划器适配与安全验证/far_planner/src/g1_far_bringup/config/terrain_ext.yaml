@@ -1,0 +1,17 @@
+scanVoxelSize: 0.1
+decayTime: 10.0
+noDecayDis: 0
+clearingDis: 30.0
+useSorting: false
+quantileZ: 0.1
+vehicleHeight: 1.4
+voxelPointUpdateThre: 100
+voxelTimeUpdateThre: 2.0
+lowerBoundZ: -1.8
+upperBoundZ: 0.4
+disRatioZ: 0.1
+terrainConnThre: 0.5
+terrainUnderVehicle: -1.15
+ceilingFilteringThre: 2.0
+localTerrainMapRadius: 4.0
+checkTerrainConn: false
